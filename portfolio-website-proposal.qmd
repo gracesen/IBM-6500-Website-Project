@@ -1,5 +1,5 @@
 ---
-title: "Portfolio Website Project Proposal"
+title: "Portfolio Website Project"
 author: "Grace Sen"
 date: today
 format:
@@ -14,7 +14,7 @@ editor: visual
 This project is a professional portfolio website showcasing my digital marketing, marketing analytics, and work experience. It is built with Quarto, maintained through GitHub, and published on Netlify.
 
 - [View my portfolio website](https://gracesenportfolio.netlify.app/)
-- [View my GitHub repository](https://github.com/gracesen/gracesen-portfolio)
+- [View my GitHub repository](https://github.com/gracesen/IBM-6500-Website-Project)
 
 # Website Content
 
