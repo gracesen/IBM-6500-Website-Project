@@ -1,0 +1,57 @@
+---
+title: "Portfolio Website Project Proposal"
+author: "Grace Sen"
+date: today
+format:
+  html:
+    toc: true
+    embed-resources: true
+editor: visual
+---
+
+# Project Overview
+
+This project is a professional portfolio website showcasing my digital marketing, marketing analytics, and work experience. It is built with Quarto, maintained through GitHub, and published on Netlify.
+
+- [View my portfolio website](https://gracesenportfolio.netlify.app/)
+- [View my GitHub repository](https://github.com/gracesen/gracesen-portfolio)
+
+# Website Content
+
+## Home Page
+
+The home page introduces my education, skills, professional interests, and career goals.
+
+## Digital Marketing Projects
+
+This page includes my work with Avenue Shabu, CPP Farm Store, Wellness Ranch Therapy, OnPoint, and Van Lang Culture JSC.
+
+## Marketing Analytics Projects
+
+This page currently includes:
+
+- Amazon Weekly Revenue Forecasting
+- Customer Conversion Prediction
+- Customer Demographics and Conversion
+- Interactive Digital Marketing Dashboard
+
+## Résumé
+
+This page presents my education, technical skills, work experience, and downloadable résumé.
+
+# Planned Projects
+
+## Website Traffic Analytics
+
+I will use GA4, Google Search Console, BigQuery, and Looker Studio to analyze traffic sources, visitor engagement, and page performance. The results will help me improve the website’s content and user experience.
+
+## RevealJS Presentation
+
+I will create a RevealJS presentation using my Amazon Weekly Revenue Forecasting project. It will present the data, forecasting methods, results, and business implications for inventory, budgeting, and promotional planning.
+
+# Next Steps
+
+- Connect the website to GA4 and Google Search Console.
+- Create a Looker Studio traffic dashboard.
+- Complete the RevealJS presentation.
+- Publish both projects on the portfolio website.
